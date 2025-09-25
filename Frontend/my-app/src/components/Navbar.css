@@ -1,0 +1,63 @@
+/* Navbar wrapper */
+.navbar {
+background-color:#be7b5c;
+  height: 80px;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Container for spacing */
+.navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 2rem;
+}
+
+/* Logo */
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #f4eded; /* Updated color for better readability */
+}
+
+/* Navigation links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* NavLink items */
+.nav-item {
+  text-decoration: none;
+  color: #e6dede; /* Updated color for readability */
+  font-size: 16px;
+  font-weight: 1000;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: 0.2s ease;
+}
+
+.nav-item:hover {
+  background-color: white; /* Updated hover color */
+  color:rgb(216, 117, 117); /* Changed text color for better contrast on hover */
+}
+
+.nav-item.active {
+  background-color: white;
+  color:rgb(216, 117, 117);
+  font-weight: bold;
+}

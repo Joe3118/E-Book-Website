@@ -1,0 +1,257 @@
+
+.home-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color:#f1d7cb;
+  color: black;
+  line-height: 1.6;
+  padding-top: 100px;
+}
+
+.library-header {
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 20px 0;
+  text-align: center;
+}
+
+.library-header h1 {
+  color: #121212; 
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.hero-section {
+  background: #111010;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero-content h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.features-section {
+  padding: 60px 20px;
+  background-color: #fff;
+}
+
+.welcome-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.welcome-card {
+  text-align: center;
+  padding: 30px;
+  border-radius: 8px;
+  background-color: #ffffff; /* Pure white */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.welcome-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-icon {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.welcome-card h3 {
+  color: #131313; /* Vibrant blue accent */
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+}
+
+.welcome-card p {
+  color: #6c757d; 
+}
+
+.books-section {
+  padding: 40px 20px;
+}
+
+.classic-section {
+  background-color: #fff;
+}
+
+.section-title {
+  font-size: 1.8rem;
+  color: #0f0f10; /* Vibrant blue accent */
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 500;
+}
+
+.book-row {
+  display: flex;
+  gap: 25px;
+  overflow-x: auto;
+  padding: 10px 5px 30px;
+  justify-content: center;
+}
+
+.book-card {
+  background-color:#cdab9c;
+  width: 180px;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.book-card.classic {
+  background: linear-gradient(135deg, #f0f8ff 0%, #e6f3ff 100%); /* Lighter blue gradient */
+}
+
+.book-cover {
+  height: 200px;
+  background: #eaeaea;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  position: relative;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.classic-cover {
+  background: linear-gradient(135deg, #c7e0ff 0%, #a4c7f0 100%); /* Cooler classic gradient */
+}
+
+.status-badge {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  padding: 5px 10px;
+  border-radius: 4px;
+  color: white;
+  font-weight: 500;
+  font-size: 0.8rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.status-badge.read {
+  background-color: #4caf50;
+}
+
+.status-badge.borrow {
+  background-color: #c6b00c;
+}
+
+.status-badge.checked-out {
+  background-color: #f44336;
+}
+
+.book-card h3 {
+  font-size: 14px;
+  margin: 0 0 8px;
+  color: #333;
+  font-weight: 600;
+}
+
+.author {
+  font-size: 15px;
+  color: #121212; /* Soft gray for secondary text */
+  margin: 0;
+
+}
+/* Make search bar compact */
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 20px auto 40px;
+  max-width: 600px;   /* reduced width */
+  padding: 8px 12px;
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* Dropdown */
+.search-bar select {
+  padding: 6px 10px;
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  cursor: pointer;
+  color: #444;
+}
+
+/* Input */
+.search-bar input {
+  flex: 1; /* take remaining space */
+  padding: 6px 10px;
+  border: none;
+  font-size: 14px;
+  outline: none;
+}
+
+/* Icon Buttons */
+.search-bar .icon-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  border-left: 1px solid #ddd; /* separator line */
+}
+
+.search-bar .icon-btn img {
+  width: 20px;
+  height: 20px;
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+}
+
+.search-bar .icon-btn:hover img {
+  opacity: 1;
+}
+
+
+
+.menu-container-total {
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+}
+
+.menu-container {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+  animation: scrollLoop 40s linear infinite;
+}
+
+.menu-container:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scrollLoop {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}

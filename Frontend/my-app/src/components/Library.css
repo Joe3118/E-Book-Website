@@ -1,0 +1,51 @@
+.library-container {
+  width: 100%;
+  height: 100vh;
+  background: #f8f8f8;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Outer Swiper (categories) */
+.swiper {
+  background: #fafafa;
+  border-radius: 12px;
+  padding: 15px;
+}
+
+/* Category cards */
+.swiper-slide {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.swiper-slide h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  text-align: center;
+}
+
+/* Inner swiper (shelves) */
+.swiper .swiper {
+  background: #eee;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* Inner swiper slides (books/subcategories) */
+.swiper .swiper .swiper-slide {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 14px;
+  padding: 20px 10px;
+  transition: transform 0.2s ease;
+}
+
+.swiper .swiper .swiper-slide:hover {
+  transform: scale(1.05);
+  background: #f0f0f0;
+}
